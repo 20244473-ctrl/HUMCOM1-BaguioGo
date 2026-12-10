@@ -22,3 +22,7 @@ All crowd index numbers on `pages/monitoring.html` are clearly labeled as demons
 ## 6. Credits
 - Custom SVG illustrations (`images/*.svg`), audio file (`media/baguio-morning-chime.wav`), HTML, and CSS authored by Rhon Vincent Madagsen for BaguioGo.
 - External reference links point to the City Government of Baguio (`https://www.baguio.gov.ph`) and OpenStreetMap (`https://www.openstreetmap.org`).
+
+
+## Pre-Submission Verification
+- Verified all 7 HTML pages, shared CSS, SVG assets, audio file, and responsive breakpoints on December 10, 2026.
