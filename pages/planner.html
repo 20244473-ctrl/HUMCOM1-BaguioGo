@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Planner Form | BaguioGo</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-block">
+      <p class="brand-title">BaguioGo</p>
+      <p class="brand-tagline">Smart Tourism &amp; Destination Guide for Baguio City</p>
+    </div>
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="../pages/destinations.html">Destinations</a>
+        <a href="../pages/map.html">Tourist Map</a>
+        <a href="../pages/monitoring.html">Crowd & Traffic</a>
+        <a href="../pages/travel-guide.html">Travel Guide</a>
+        <a href="../pages/planner.html" class="active" aria-current="page">Trip Planner</a>
+        <a href="../pages/about.html">About & FAQ</a>
+    </nav>
+  </div>
+</header>
+  <main class="page-main">
+    <section class="hero-panel">
+      <h1>Smart Trip Planner</h1>
+      <p>
+        Enter your trip preferences below to organize your Baguio City visit around calmer travel windows.
+      </p>
+    </section>
+
+    <form class="planner-form" action="#" method="get" aria-label="Baguio Trip Planner Form">
+      <div class="form-field">
+        <label for="visitor-name">Full Name *</label>
+        <span class="form-hint" id="name-hint">Required: Enter at least 2 characters so we can label your draft plan.</span>
+        <input type="text" id="visitor-name" name="visitor_name" minlength="2" required aria-describedby="name-hint" placeholder="e.g., Rhon Vincent Madagsen">
+      </div>
+
+      <div class="form-field">
+        <label for="visitor-email">Email Address *</label>
+        <span class="form-hint" id="email-hint">Required: Enter a valid email address (for example, name@example.com).</span>
+        <input type="email" id="visitor-email" name="visitor_email" required aria-describedby="email-hint" placeholder="you@example.com">
+      </div>
+
+      <div class="form-field">
+        <label for="arrival-date">Target Arrival Date *</label>
+        <span class="form-hint" id="date-hint">Required: Choose your planned arrival date in Baguio City.</span>
+        <input type="date" id="arrival-date" name="arrival_date" required aria-describedby="date-hint">
+      </div>
+
+      <div class="form-field">
+        <label for="traveler-count">Number of Travelers *</label>
+        <span class="form-hint" id="count-hint">Required: Enter between 1 and 20 travelers.</span>
+        <input type="number" id="traveler-count" name="traveler_count" min="1" max="20" value="2" required aria-describedby="count-hint">
+      </div>
+
+      <div class="form-field">
+        <label for="preferred-zone">Preferred Area</label>
+        <span class="form-hint" id="zone-hint">Optional: Select the main area you want to explore first.</span>
+        <select id="preferred-zone" name="preferred_zone" aria-describedby="zone-hint">
+          <option value="burnham">Burnham &amp; Central Area</option>
+          <option value="ridge">Mines View, Wright Park &amp; Botanical Garden</option>
+          <option value="john-hay">Camp John Hay Trails</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <span>Preferred Pace</span>
+        <span class="form-hint">Choose how relaxed you want your daily schedule to be.</span>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="pace" value="relaxed" checked>
+            Relaxed &amp; unhurried
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="pace" value="balanced">
+            Balanced sightseeing
+          </label>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <button type="submit" class="btn-primary">Save Trip Preferences</button>
+        <a href="travel-guide.html" class="btn-secondary">Review Checklist First</a>
+      </div>
+    </form>
+  </main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p><strong>BaguioGo</strong> — Rhon Vincent Madagsen (BSIT IDA4)</p>
+      <p>HUMCOM1 Final Project · Baguio City, Benguet, Philippines</p>
+    </div>
+    <div>
+      <p><a href="../pages/about.html#faq">FAQ &amp; Support Contact</a> · <a href="../pages/planner.html">Plan Your Trip</a></p>
+      <p>Official City Info: <a href="https://www.baguio.gov.ph" target="_blank" rel="noopener noreferrer">City Government of Baguio</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

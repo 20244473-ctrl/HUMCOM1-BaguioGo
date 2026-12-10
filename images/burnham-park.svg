@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrated view of Burnham Park lagoon surrounded by pine trees and boats">
+  <rect width="640" height="360" fill="#DCE6D5"/>
+  <rect y="230" width="640" height="130" fill="#5D8263"/>
+  <polygon points="40,230 95,120 150,230" fill="#2F5233"/>
+  <polygon points="120,230 185,100 250,230" fill="#3B6340"/>
+  <polygon points="430,230 495,110 560,230" fill="#2F5233"/>
+  <polygon points="510,230 570,130 630,230" fill="#3B6340"/>
+  <ellipse cx="320" cy="285" rx="210" ry="48" fill="#8FB0A9"/>
+  <ellipse cx="320" cy="285" rx="150" ry="26" fill="#A9C7C0"/>
+  <rect x="275" y="268" width="70" height="18" rx="6" fill="#6B4C35"/>
+  <text x="32" y="44" font-family="Georgia, serif" font-size="22" fill="#3B2818" font-weight="bold">Burnham Park Lagoon — Baguio City</text>
+</svg>

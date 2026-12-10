@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrated pine forest trail at Camp John Hay">
+  <rect width="640" height="360" fill="#D8E2D5"/>
+  <rect y="210" width="640" height="150" fill="#5A7A5C"/>
+  <polygon points="150,240 240,240 380,360 190,360" fill="#C9B79C"/>
+  <rect x="85" y="90" width="22" height="150" fill="#6B4C35"/>
+  <polygon points="96,45 45,140 147,140" fill="#2F5233"/>
+  <rect x="520" y="80" width="24" height="160" fill="#6B4C35"/>
+  <polygon points="532,35 478,135 586,135" fill="#2F5233"/>
+  <text x="32" y="44" font-family="Georgia, serif" font-size="22" fill="#3B2818" font-weight="bold">Camp John Hay Pine Trail</text>
+</svg>

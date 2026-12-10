@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrated slope street scene along Session Road in Baguio City">
+  <rect width="640" height="360" fill="#EFE8D8"/>
+  <polygon points="0,360 220,170 420,170 640,360" fill="#4E463F"/>
+  <line x1="320" y1="175" x2="320" y2="355" stroke="#EAE3D2" stroke-width="6" stroke-dasharray="18,14"/>
+  <rect x="55" y="95" width="110" height="110" fill="#C79A6B"/>
+  <rect x="475" y="85" width="115" height="115" fill="#7D9B7E"/>
+  <text x="32" y="44" font-family="Georgia, serif" font-size="22" fill="#3B2818" font-weight="bold">Session Road Corridor</text>
+</svg>
