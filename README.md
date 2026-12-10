@@ -13,3 +13,7 @@
 5. `pages/travel-guide.html` — Four-step trip guide, departure checklist, and audio cue
 6. `pages/planner.html` — Validated HTML5 trip planner form with hints and labels
 7. `pages/about.html` — Project overview, FAQ section with text contact method, and source credits
+
+
+   ## Local Preview
+Open `index.html` in any modern desktop or mobile browser to preview the site locally.
